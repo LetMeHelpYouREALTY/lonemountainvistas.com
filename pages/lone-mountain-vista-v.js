@@ -3,6 +3,7 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function LoneMountainVistaV() {
   return (
@@ -310,6 +311,13 @@ export default function LoneMountainVistaV() {
               <RealScoutAdvancedSearch className="neighborhood-search-widget" />
             </div>
 
+            <BookingCta
+              audience="buyer"
+              heading="Interested in Lone Mountain Vista V homes?"
+              body="Book a buyer consultation with Dr. Jan Duffy to review walkable inventory near Majestic Park — or call 702-222-1964."
+              placement="vista-v-page-cta"
+            />
+
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4 mt-8">Related Resources</h3>
             <ul className="space-y-2">
               <li>
@@ -324,7 +332,7 @@ export default function LoneMountainVistaV() {
               </li>
               <li>
                 <Link href="/estates-lone-mountain" className="text-[#3A8DDE] hover:underline">
-                  Discover The Estates at Lone Mountain luxury community
+                  Discover The Estates at Lone Mountain custom homes
                 </Link>
               </li>
               <li>
