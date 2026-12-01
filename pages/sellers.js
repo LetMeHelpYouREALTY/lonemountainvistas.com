@@ -3,6 +3,7 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function Sellers() {
   return (
@@ -40,18 +41,12 @@ export default function Sellers() {
             Understanding your home&apos;s current market value is the foundation of a successful sale. A Comparative Market Analysis (CMA) examines similar properties that have recently sold, are currently on the market, or were listed but didn&apos;t sell. This analysis helps determine the optimal listing price to attract buyers while maximizing your return.
           </p>
 
-          <div className="bg-blue-50 border-l-4 border-[#1E6BB8] p-6 my-8 rounded">
-            <h3 className="text-xl font-semibold text-[#0A2540] mb-3">Free Home Valuation</h3>
-            <p className="text-gray-700 mb-4">
-              Contact me for a complimentary, no-obligation market analysis of your home. I&apos;ll analyze recent sales, current market conditions, and your home&apos;s unique features to provide an accurate price estimate.
-            </p>
-            <p className="text-gray-700 mb-2">
-              📞 <a href="tel:702-222-1964" className="text-[#1E6BB8] hover:underline font-semibold">702-222-1964</a>
-            </p>
-            <p className="text-gray-700">
-              ✉️ <a href="mailto:DrDuffySells@LoneMountainVistas.com" className="text-[#1E6BB8] hover:underline">DrDuffySells@LoneMountainVistas.com</a>
-            </p>
-          </div>
+          <BookingCta
+            audience="seller"
+            heading="Get a free market analysis"
+            body="Book a listing consultation with Dr. Jan Duffy for a complimentary look at recent sales, current inventory, and a pricing strategy for your Lone Mountain home."
+            placement="sellers-page-valuation"
+          />
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
             Step 2: Prepare Your Home for Sale
@@ -180,18 +175,12 @@ export default function Sellers() {
             After accepting an offer, the buyer will conduct inspections and secure financing. Your agent will coordinate with all parties, handle any issues that arise, and guide you through to closing day when you&apos;ll sign the final documents and transfer ownership.
           </p>
 
-          <div className="bg-blue-50 border-l-4 border-[#1E6BB8] p-6 my-8 rounded">
-            <h3 className="text-xl font-semibold text-[#0A2540] mb-3">Ready to Sell Your Home?</h3>
-            <p className="text-gray-700 mb-4">
-              Contact me for a free market analysis and to discuss how I can help you achieve your selling goals.
-            </p>
-            <p className="text-gray-700 mb-2">
-              📞 <a href="tel:702-222-1964" className="text-[#1E6BB8] hover:underline font-semibold">702-222-1964</a>
-            </p>
-            <p className="text-gray-700">
-              ✉️ <a href="mailto:DrDuffySells@LoneMountainVistas.com" className="text-[#1E6BB8] hover:underline">DrDuffySells@LoneMountainVistas.com</a>
-            </p>
-          </div>
+          <BookingCta
+            audience="seller"
+            heading="Ready to list your home?"
+            body="Schedule a listing consultation to review timing, preparation, and marketing for your Lone Mountain property — or call Dr. Jan Duffy directly."
+            placement="sellers-page-cta"
+          />
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">See What&apos;s on the Market</h3>

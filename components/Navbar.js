@@ -1,6 +1,9 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
+import { calendlyUrl, CALENDLY_BUYER } from '../lib/calendly';
+
+const NAV_BUYER_CONSULT_URL = calendlyUrl(CALENDLY_BUYER, 'nav-schedule');
 
 // Navigation items matching existing pages and planned structure
 const navItems = [
@@ -152,6 +155,15 @@ export default function Navbar() {
 
             {/* CTA Button & Mobile Toggle */}
             <div className="flex items-center gap-3">
+              <a
+                href={NAV_BUYER_CONSULT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden md:inline-flex items-center px-4 py-2.5 border border-[#1a365d] text-[#1a365d] hover:bg-[#1a365d] hover:text-white text-sm font-semibold rounded-lg transition-colors"
+              >
+                Schedule Consult
+                <span className="sr-only"> (opens Calendly in a new tab)</span>
+              </a>
               <Link
                 href="/all-properties"
                 className="hidden sm:inline-flex items-center px-5 py-2.5 bg-[#1E6BB8] hover:bg-[#155A94] text-white text-sm font-semibold rounded-lg transition-colors shadow-md hover:shadow-lg"

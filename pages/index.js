@@ -13,9 +13,10 @@ import {
   homeFaqSchema,
 } from '../lib/homeSeo';
 import { serializeJsonLd } from '../lib/serializeJsonLd';
+import { calendlyUrl, CALENDLY_BUYER, CALENDLY_LISTING } from '../lib/calendly';
 
-const CALENDLY_BUYER_URL =
-  'https://calendly.com/drjanduffy/buyer-consultation-30-min?hide_gdpr_banner=1&utm_source=lonemountainvistas.com&utm_medium=website&utm_content=home-agent-card';
+const CALENDLY_BUYER_URL = calendlyUrl(CALENDLY_BUYER, 'home-agent-card');
+const CALENDLY_LISTING_URL = calendlyUrl(CALENDLY_LISTING, 'home-hero-valuation');
 
 export default function Home() {
   return (
@@ -71,9 +72,15 @@ export default function Home() {
                 <Link href="/all-properties" className="hero-cta-primary">
                   Browse Properties
                 </Link>
-                <Link href="/contact" className="hero-cta-secondary">
-                  Get Free Valuation
-                </Link>
+                <a
+                  href={CALENDLY_LISTING_URL}
+                  className="hero-cta-secondary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book a Listing Consult
+                  <span className="sr-only"> (opens Calendly in a new tab)</span>
+                </a>
               </div>
 
               <div className="hero-stats">

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function Buyers() {
   return (
@@ -147,18 +148,12 @@ export default function Buyers() {
             The closing process involves finalizing your mortgage, completing a final walk-through, signing all documents, and transferring ownership. Your agent and lender will guide you through every step to ensure a smooth closing day.
           </p>
 
-          <div className="bg-blue-50 border-l-4 border-[#1E6BB8] p-6 my-8 rounded">
-            <h3 className="text-xl font-semibold text-[#0A2540] mb-3">Ready to Start Your Home Search?</h3>
-            <p className="text-gray-700 mb-4">
-              Contact me today to begin your home buying journey in Lone Mountain.
-            </p>
-            <p className="text-gray-700 mb-2">
-              📞 <a href="tel:702-222-1964" className="text-[#1E6BB8] hover:underline font-semibold">702-222-1964</a>
-            </p>
-            <p className="text-gray-700">
-              ✉️ <a href="mailto:DrDuffySells@LoneMountainVistas.com" className="text-[#1E6BB8] hover:underline">DrDuffySells@LoneMountainVistas.com</a>
-            </p>
-          </div>
+          <BookingCta
+            audience="buyer"
+            heading="Ready to start your Lone Mountain home search?"
+            body="Book a 30-minute buyer consultation with Dr. Jan Duffy, or call to talk through neighborhoods, inventory, and next steps."
+            placement="buyers-page-cta"
+          />
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Search Available Properties</h3>

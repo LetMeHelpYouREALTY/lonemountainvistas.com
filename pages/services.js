@@ -3,6 +3,7 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function Services() {
   return (
@@ -133,18 +134,12 @@ export default function Services() {
             </div>
           </div>
 
-          <div className="bg-blue-50 border-l-4 border-[#1E6BB8] p-6 my-8 rounded">
-            <h3 className="text-2xl font-bold text-[#0A2540] mb-4">Ready to Get Started?</h3>
-            <p className="text-gray-700 mb-4">
-              Contact me today to discuss how I can help you achieve your real estate goals.
-            </p>
-            <p className="text-gray-700 mb-2">
-              📞 <a href="tel:702-222-1964" className="text-[#1E6BB8] hover:underline font-semibold">702-222-1964</a>
-            </p>
-            <p className="text-gray-700">
-              ✉️ <a href="mailto:DrDuffySells@LoneMountainVistas.com" className="text-[#1E6BB8] hover:underline">DrDuffySells@LoneMountainVistas.com</a>
-            </p>
-          </div>
+          <BookingCta
+            audience="buyer"
+            heading="Ready to get started?"
+            body="Book a buyer consultation with Dr. Jan Duffy, or call 702-222-1964. Sellers can schedule a listing consultation from the Seller&apos;s Guide."
+            placement="services-page-cta"
+          />
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Search Properties</h3>

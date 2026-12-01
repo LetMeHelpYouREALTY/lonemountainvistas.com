@@ -2,6 +2,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
+import { calendlyUrl, CALENDLY_BUYER, CALENDLY_LISTING } from '../lib/calendly';
 
 export default function Contact() {
   return (
@@ -53,6 +54,39 @@ export default function Contact() {
                 </a>
               </p>
             </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6 my-8">
+            <a
+              href={calendlyUrl(CALENDLY_BUYER, 'contact-page-buyer')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block bg-white p-6 rounded-lg shadow-md border border-[#e3e8ef] hover:border-[#3A8DDE] transition-colors"
+            >
+              <h2 className="text-xl font-bold text-[#0A2540] mb-2">Buyers</h2>
+              <p className="text-gray-700 mb-3">
+                Book a 30-minute buyer consultation to plan your Lone Mountain search.
+              </p>
+              <span className="text-[#1E6BB8] font-semibold">
+                Schedule on Calendly
+                <span className="sr-only"> (opens Calendly in a new tab)</span>
+              </span>
+            </a>
+            <a
+              href={calendlyUrl(CALENDLY_LISTING, 'contact-page-seller')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block bg-white p-6 rounded-lg shadow-md border border-[#e3e8ef] hover:border-[#3A8DDE] transition-colors"
+            >
+              <h2 className="text-xl font-bold text-[#0A2540] mb-2">Sellers</h2>
+              <p className="text-gray-700 mb-3">
+                Book a listing consultation for pricing strategy and market timing.
+              </p>
+              <span className="text-[#1E6BB8] font-semibold">
+                Schedule on Calendly
+                <span className="sr-only"> (opens Calendly in a new tab)</span>
+              </span>
+            </a>
           </div>
 
           <div className="bg-blue-50 border-l-4 border-[#1E6BB8] p-6 my-8 rounded">
