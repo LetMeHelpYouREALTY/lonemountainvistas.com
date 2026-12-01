@@ -59,7 +59,7 @@ export default function EstatesLoneMountain() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The community&apos;s location near the 215 Beltway provides residents with efficient access to destinations throughout the Las Vegas Valley. This connectivity is particularly valuable for professionals who need to commute to various parts of the metropolitan area, as well as families who appreciate the ability to quickly reach shopping, dining, entertainment, and educational facilities. The 215 freeway serves as a major artery connecting northwest Las Vegas to Summerlin, Downtown Las Vegas, and other key areas.
+            The community&apos;s location near the 215 Beltway provides efficient access across the Las Vegas Valley. Commuters can reach Summerlin, Downtown Las Vegas, shopping, dining, and other destinations without long surface-street detours.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">

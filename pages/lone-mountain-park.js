@@ -163,7 +163,7 @@ export default function LoneMountainPark() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Recognizing that many visitors want to share their outdoor experiences with their pets, Lone Mountain Regional Park features well-maintained dog parks where dogs can exercise and socialize in a safe, enclosed environment. These facilities are particularly appreciated by residents of nearby communities who seek convenient access to quality dog recreation areas. The dog parks are designed with appropriate surfacing, shade structures, and separation areas for dogs of different sizes or temperaments.
+            Lone Mountain Regional Park features dog parks with enclosed runs, surfacing, shade structures, and separation areas for dogs of different sizes or temperaments.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">

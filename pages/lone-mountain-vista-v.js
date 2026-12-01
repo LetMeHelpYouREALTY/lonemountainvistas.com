@@ -59,7 +59,7 @@ export default function LoneMountainVistaV() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Lone Mountain Vista V is strategically positioned northwest of Majestic Park and northwest of Shadow Hills, placing it within a well-established residential area of northwest Las Vegas. This location provides residents with access to nearby parks, recreational facilities, and the amenities that have developed to serve the surrounding neighborhoods, while maintaining the distinct character that defines Lone Mountain Vista V.
+            Lone Mountain Vista V sits northwest of Majestic Park and northwest of Shadow Hills in northwest Las Vegas. That placement puts parks, recreation, and daily errands within a short drive while keeping a quieter residential street pattern.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
@@ -107,7 +107,7 @@ export default function LoneMountainVistaV() {
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The proximity to amenities means that residents can easily access grocery stores, restaurants, medical facilities, schools, and other essential services, reducing the time and effort required for routine errands and activities. This accessibility contributes to quality of life by making daily living more efficient and enjoyable, while also supporting the neighborhood&apos;s appeal to busy professionals and families managing multiple commitments.
+            Nearby grocery stores, restaurants, medical offices, and Clark County School District campuses cut drive time for routine errands. Confirm school assignments by address before relying on any campus for a specific home.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
@@ -283,7 +283,7 @@ export default function LoneMountainVistaV() {
           </h2>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Lone Mountain Vista V&apos;s location northwest of Majestic Park and northwest of Shadow Hills places it within a well-established residential area of northwest Las Vegas, providing context for understanding the neighborhood&apos;s character and advantages.
+            Lone Mountain Vista V&apos;s location northwest of Majestic Park and northwest of Shadow Hills places it among other northwest Las Vegas residential streets with parks and daily services close by.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">

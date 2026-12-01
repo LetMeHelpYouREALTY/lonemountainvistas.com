@@ -41,10 +41,10 @@ export default function Services() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Personalized Home Search</h3>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                Save time and find your perfect home faster with personalized search assistance. I&apos;ll help you identify properties that match your criteria, schedule viewings, and provide insights about neighborhoods, schools, and local amenities.
+                Save time and find your perfect home faster with personalized search assistance. I&apos;ll help you identify properties that match your criteria, schedule viewings, and provide insights about neighborhoods, parks, and local amenities.
               </p>
               <ul className="list-disc list-inside text-gray-700 space-y-2">
-                <li>Access to exclusive listings and off-market properties</li>
+                <li>Access to MLS listings and off-market opportunities</li>
                 <li>Automated search alerts based on your preferences</li>
                 <li>Neighborhood research and community insights</li>
                 <li>Property comparison and analysis</li>

@@ -23,7 +23,7 @@ export default function AllProperties({ properties }) {
 
         <div className="mb-12 bg-blue-50 p-6 rounded-lg">
           <h2 className="text-2xl font-bold text-[#0A2540] mb-4 text-center">Search Properties</h2>
-          <p className="text-gray-600 mb-4 text-center">Search by neighborhood, city, or school</p>
+          <p className="text-gray-600 mb-4 text-center">Search by neighborhood, city, or ZIP</p>
           <div className="flex justify-center">
             <RealScoutSimpleSearch className="all-properties-simple-search-widget" />
           </div>

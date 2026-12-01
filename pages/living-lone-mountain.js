@@ -47,7 +47,7 @@ export default function LivingLoneMountain() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The Lone Mountain community attracts a diverse demographic that includes buyers seeking parks, nearby schools, and recreational opportunities, professionals who value proximity to employment centers and transportation routes, and active adults who appreciate the outdoor recreation and natural setting. This diversity creates a vibrant, engaged community where residents share common values regarding quality of life, environmental appreciation, and active lifestyles.
+            Buyers in Lone Mountain often prioritize parks, recreation, employment-center access, and 215 Beltway connections. The area supports outdoor-oriented routines with Lone Mountain Park nearby and surface-street links to Summerlin and Centennial Hills.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
@@ -99,7 +99,7 @@ export default function LivingLoneMountain() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            For residents with dogs, the park&apos;s dedicated dog parks provide safe, enclosed spaces where pets can exercise and socialize. This amenity is particularly valuable in a community where many residents own pets and appreciate the ability to incorporate their animals into outdoor recreation activities. The dog parks are designed with appropriate surfacing, shade structures, and separation areas that accommodate dogs of different sizes and temperaments.
+            For residents with dogs, the park&apos;s dedicated dog parks provide enclosed spaces with surfacing, shade structures, and separation areas for dogs of different sizes and temperaments.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
@@ -191,7 +191,7 @@ export default function LivingLoneMountain() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The Lone Mountain area is served by the Clark County School District, which operates public schools throughout the Las Vegas area. Families should research specific school assignments, as these can vary based on exact location within the Lone Mountain area. The district operates elementary, middle, and high schools that serve the northwest Las Vegas area.
+            The Lone Mountain area is served by the Clark County School District. Confirm school assignments for a specific address, since boundaries can vary by parcel within northwest Las Vegas.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">

@@ -8,15 +8,16 @@ import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
 import {
   HOME_FAQS,
   HOME_META_DESCRIPTION,
+  HOME_OG_IMAGE_ALT,
   HOME_PAGE_TITLE,
   HOME_PHONE,
   homeFaqSchema,
 } from '../lib/homeSeo';
 import { serializeJsonLd } from '../lib/serializeJsonLd';
-import { calendlyUrl, CALENDLY_BUYER, CALENDLY_LISTING } from '../lib/calendly';
+import { calendlyUrl, CALENDLY_BUYER } from '../lib/calendly';
 
 const CALENDLY_BUYER_URL = calendlyUrl(CALENDLY_BUYER, 'home-agent-card');
-const CALENDLY_LISTING_URL = calendlyUrl(CALENDLY_LISTING, 'home-hero-valuation');
+const CALENDLY_MIDPAGE_URL = calendlyUrl(CALENDLY_BUYER, 'home-midpage-cta');
 
 export default function Home() {
   return (
@@ -36,7 +37,7 @@ export default function Home() {
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Lone Mountain Vistas - Luxury Real Estate in Northwest Las Vegas" />
+        <meta property="og:image:alt" content={HOME_OG_IMAGE_ALT} />
         <meta property="og:site_name" content="Lone Mountain Vistas" />
         <meta property="og:locale" content="en_US" />
 
@@ -48,7 +49,7 @@ export default function Home() {
         <meta name="twitter:title" content={HOME_PAGE_TITLE} />
         <meta name="twitter:description" content={HOME_META_DESCRIPTION} />
         <meta name="twitter:image" content="https://lonemountainvistas.com/images/og-image.jpg" />
-        <meta name="twitter:image:alt" content="Lone Mountain Vistas - Luxury Real Estate in Northwest Las Vegas" />
+        <meta name="twitter:image:alt" content={HOME_OG_IMAGE_ALT} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: serializeJsonLd(homeFaqSchema) }}
@@ -64,8 +65,8 @@ export default function Home() {
                 <span className="hero-title-accent"> Lone Mountain Vistas</span>
               </h1>
               <p className="hero-subtitle">
-                Premier luxury real estate in northwest Las Vegas. Experience the perfect blend of mountain views,
-                modern amenities, and exceptional community living.
+                Mountain-view homes in northwest Las Vegas. Search current listings, then book a buyer consult
+                with Dr. Jan Duffy, REALTOR®.
               </p>
 
               <div className="hero-cta-group">
@@ -73,12 +74,12 @@ export default function Home() {
                   Browse Properties
                 </Link>
                 <a
-                  href={CALENDLY_LISTING_URL}
+                  href={CALENDLY_BUYER_URL}
                   className="hero-cta-secondary"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a Listing Consult
+                  Book a Buyer Consult
                   <span className="sr-only"> (opens Calendly in a new tab)</span>
                 </a>
               </div>
@@ -93,20 +94,20 @@ export default function Home() {
                   <div className="stat-label">Total Sales</div>
                 </div>
                 <div className="stat-item">
-                  <div className="stat-number">500+</div>
-                  <div className="stat-label">Happy Clients</div>
+                  <div className="stat-number">35 Years</div>
+                  <div className="stat-label">in Las Vegas</div>
                 </div>
               </div>
             </div>
 
             <div className="hero-agent-card">
               <div className="agent-card-header">
-                <div className="agent-badge">Top Agent</div>
+                <div className="agent-badge">BHHS Nevada</div>
               </div>
               <div className="agent-card-content">
                 <h3 className="agent-card-name">Dr. Jan Duffy</h3>
-                <p className="agent-card-company">REALTOR®</p>
-                <p className="agent-card-role">Head of Lone Mountain Heights Team</p>
+                <p className="agent-card-company">REALTOR® · License S.0197614.LLC</p>
+                <p className="agent-card-role">Berkshire Hathaway HomeServices Nevada Properties</p>
                 <div className="agent-card-divider"></div>
                 <div className="agent-card-contact">
                   <a href={`tel:${HOME_PHONE}`} className="agent-phone">
@@ -147,10 +148,41 @@ export default function Home() {
           {/* Search Widget Section */}
           <div className="hero-search-container">
             <h2 className="hero-search-title">Start Your Property Search</h2>
-            <p className="hero-search-subtitle">Search by neighborhood, city, or school</p>
+            <p className="hero-search-subtitle">Search by neighborhood, city, or ZIP</p>
             <div className="flex justify-center">
               <RealScoutSimpleSearch className="hero-simple-search-widget" />
             </div>
+          </div>
+        </section>
+
+        <section className="office-listings-section">
+          <h2 className="listings-title">Featured Properties</h2>
+          <p className="listings-lead">
+            Browse active inventory near Lone Mountain, then schedule a consult when you want a private showing plan.
+          </p>
+          <RealScoutOfficeListings />
+        </section>
+
+        <section className="home-convert-band" aria-labelledby="home-convert-heading">
+          <h2 id="home-convert-heading" className="home-convert-title">
+            Ready to tour northwest Las Vegas homes?
+          </h2>
+          <p className="home-convert-copy">
+            Call Dr. Jan Duffy at {HOME_PHONE}, or book a 30-minute buyer consultation online.
+          </p>
+          <div className="home-convert-actions">
+            <a href={`tel:${HOME_PHONE}`} className="home-convert-primary">
+              Call {HOME_PHONE}
+            </a>
+            <a
+              href={CALENDLY_MIDPAGE_URL}
+              className="home-convert-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book on Calendly
+              <span className="sr-only"> (opens Calendly in a new tab)</span>
+            </a>
           </div>
         </section>
 
@@ -163,7 +195,7 @@ export default function Home() {
             </Link>
             <Link href="/estates-lone-mountain" className="nav-link">
               <span className="nav-link-title">The Estates at Lone Mountain</span>
-              <span className="nav-link-desc">Luxury custom homes near the park</span>
+              <span className="nav-link-desc">Custom homes near the park</span>
             </Link>
             <Link href="/living-lone-mountain" className="nav-link">
               <span className="nav-link-title">Living in Lone Mountain</span>
@@ -226,11 +258,6 @@ export default function Home() {
               </div>
             ))}
           </dl>
-        </section>
-
-        <section className="office-listings-section">
-          <h2 className="listings-title">Featured Properties</h2>
-          <RealScoutOfficeListings />
         </section>
       </main>
 
@@ -390,8 +417,72 @@ export default function Home() {
         .listings-title {
           font-size: 1.8rem;
           color: #0A2540;
-          margin-bottom: 1.5rem;
+          margin-bottom: 0.75rem;
           text-align: center;
+        }
+        .listings-lead {
+          font-size: 1rem;
+          color: #555;
+          margin: 0 auto 1.5rem;
+          max-width: 40rem;
+          line-height: 1.5;
+          text-align: center;
+        }
+        .home-convert-band {
+          margin-top: 3rem;
+          margin-left: auto;
+          margin-right: auto;
+          width: 100%;
+          max-width: 900px;
+          padding: 2rem;
+          background: linear-gradient(135deg, #0A2540 0%, #1E6BB8 100%);
+          border-radius: 12px;
+          color: #fff;
+          text-align: center;
+        }
+        .home-convert-title {
+          font-size: 1.6rem;
+          margin-bottom: 0.75rem;
+          color: #fff;
+        }
+        .home-convert-copy {
+          font-size: 1.05rem;
+          margin: 0 auto 1.25rem;
+          max-width: 36rem;
+          line-height: 1.5;
+          color: rgba(255, 255, 255, 0.92);
+        }
+        .home-convert-actions {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.75rem;
+          justify-content: center;
+        }
+        .home-convert-primary,
+        .home-convert-secondary {
+          display: inline-block;
+          padding: 0.75rem 1.25rem;
+          border-radius: 8px;
+          font-weight: 600;
+          text-decoration: none;
+          transition: transform 0.2s, background-color 0.2s;
+        }
+        .home-convert-primary {
+          background: #fff;
+          color: #0A2540;
+        }
+        .home-convert-primary:hover {
+          transform: translateY(-1px);
+          background: #f3f6fa;
+        }
+        .home-convert-secondary {
+          background: transparent;
+          color: #fff;
+          border: 2px solid rgba(255, 255, 255, 0.85);
+        }
+        .home-convert-secondary:hover {
+          transform: translateY(-1px);
+          background: rgba(255, 255, 255, 0.12);
         }
         .home-faq-section {
           margin-top: 3rem;

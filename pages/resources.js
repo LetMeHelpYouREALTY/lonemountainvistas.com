@@ -184,7 +184,7 @@ export default function Resources() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-xl font-semibold text-[#0A2540] mb-3">Schools & Education</h3>
               <p className="text-gray-700 mb-4">
-                The Lone Mountain area is served by the Clark County School District. Research specific schools, ratings, and programs to find the best fit for your family.
+                The Lone Mountain area is served by the Clark County School District. Confirm campus assignments, programs, and boundary maps for the specific address you are considering.
               </p>
               <p className="text-gray-700 text-sm">
                 Contact me for information about schools in specific neighborhoods.

@@ -8,7 +8,11 @@
 
 const fs = require('fs');
 const path = require('path');
-const { HOME_META_DESCRIPTION, HOME_PAGE_TITLE } = require('../lib/homeSeo');
+const {
+  HOME_META_DESCRIPTION,
+  HOME_OG_IMAGE_ALT,
+  HOME_PAGE_TITLE,
+} = require('../lib/homeSeo');
 
 const OUT_DIR = path.join(process.cwd(), 'out');
 const INDEX_HTML = path.join(OUT_DIR, 'index.html');
@@ -25,7 +29,7 @@ const META_TAGS = `
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Lone Mountain Vistas - Luxury Real Estate in Northwest Las Vegas" />
+        <meta property="og:image:alt" content="${HOME_OG_IMAGE_ALT}" />
         <meta property="og:site_name" content="Lone Mountain Vistas" />
         <meta property="og:locale" content="en_US" />
 
@@ -37,7 +41,7 @@ const META_TAGS = `
         <meta name="twitter:title" content="${HOME_PAGE_TITLE}" />
         <meta name="twitter:description" content="${HOME_META_DESCRIPTION}" />
         <meta name="twitter:image" content="https://lonemountainvistas.com/images/og-image.jpg" />
-        <meta name="twitter:image:alt" content="Lone Mountain Vistas - Luxury Real Estate in Northwest Las Vegas" />
+        <meta name="twitter:image:alt" content="${HOME_OG_IMAGE_ALT}" />
 `;
 
 function injectMetaTags() {
