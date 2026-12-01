@@ -8,17 +8,18 @@
 
 const fs = require('fs');
 const path = require('path');
+const { HOME_META_DESCRIPTION, HOME_PAGE_TITLE } = require('../lib/homeSeo');
 
 const OUT_DIR = path.join(process.cwd(), 'out');
 const INDEX_HTML = path.join(OUT_DIR, 'index.html');
 
-// Meta tags for homepage
+// Meta tags for homepage (copy kept in sync via lib/homeSeo.js)
 const META_TAGS = `
         <!-- Open Graph / Facebook -->
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://lonemountainvistas.com/" />
-        <meta property="og:title" content="Lone Mountain Vistas | Luxury Real Estate in Northwest Las Vegas" />
-        <meta property="og:description" content="Homes near Lone Mountain in northwest Las Vegas. Search listings, book a buyer consult, or call Dr. Jan Duffy, REALTOR®, at 702-222-1964." />
+        <meta property="og:title" content="${HOME_PAGE_TITLE}" />
+        <meta property="og:description" content="${HOME_META_DESCRIPTION}" />
         <meta property="og:image" content="https://lonemountainvistas.com/images/og-image.jpg" />
         <meta property="og:image:secure_url" content="https://lonemountainvistas.com/images/og-image.jpg" />
         <meta property="og:image:type" content="image/jpeg" />
@@ -33,8 +34,8 @@ const META_TAGS = `
         <meta name="twitter:site" content="@LoneMountainVistas" />
         <meta name="twitter:creator" content="@LoneMountainVistas" />
         <meta name="twitter:url" content="https://lonemountainvistas.com/" />
-        <meta name="twitter:title" content="Lone Mountain Vistas | Luxury Real Estate in Northwest Las Vegas" />
-        <meta name="twitter:description" content="Homes near Lone Mountain in northwest Las Vegas. Search listings, book a buyer consult, or call Dr. Jan Duffy, REALTOR®, at 702-222-1964." />
+        <meta name="twitter:title" content="${HOME_PAGE_TITLE}" />
+        <meta name="twitter:description" content="${HOME_META_DESCRIPTION}" />
         <meta name="twitter:image" content="https://lonemountainvistas.com/images/og-image.jpg" />
         <meta name="twitter:image:alt" content="Lone Mountain Vistas - Luxury Real Estate in Northwest Las Vegas" />
 `;

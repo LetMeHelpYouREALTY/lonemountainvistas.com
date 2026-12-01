@@ -5,56 +5,30 @@ import RealScoutWidget from '../components/RealScoutWidget';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
-
-const HOME_META_DESCRIPTION =
-  'Homes near Lone Mountain in northwest Las Vegas. Search listings, book a buyer consult, or call Dr. Jan Duffy, REALTOR®, at 702-222-1964.';
+import {
+  HOME_FAQS,
+  HOME_META_DESCRIPTION,
+  HOME_PAGE_TITLE,
+  HOME_PHONE,
+  homeFaqSchema,
+} from '../lib/homeSeo';
+import { serializeJsonLd } from '../lib/serializeJsonLd';
 
 const CALENDLY_BUYER_URL =
   'https://calendly.com/drjanduffy/buyer-consultation-30-min?hide_gdpr_banner=1&utm_source=lonemountainvistas.com&utm_medium=website&utm_content=home-agent-card';
-
-const HOME_FAQS = [
-  {
-    question: 'Where is Lone Mountain Park and what amenities does it offer?',
-    answer:
-      'Clark County operates Lone Mountain Park at 4425 N. Jensen St., Las Vegas, NV 89129. The park includes an equestrian arena, pickleball, basketball and tennis courts, and playgrounds.',
-  },
-  {
-    question: 'How do I start searching for homes near Lone Mountain?',
-    answer:
-      'Use the property search widget on this homepage, or open the All Properties page to browse current listings in the area.',
-  },
-  {
-    question: 'How do I book a buyer consultation with Dr. Jan Duffy?',
-    answer:
-      'Use the Book a Buyer Consult link in the agent card on this page, or call Dr. Jan Duffy at 702-222-1964.',
-  },
-];
-
-const homeFaqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: HOME_FAQS.map(({ question, answer }) => ({
-    '@type': 'Question',
-    name: question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: answer,
-    },
-  })),
-};
 
 export default function Home() {
   return (
     <div className="container">
       <Head>
-        <title>Lone Mountain Vistas | Luxury Real Estate in Northwest Las Vegas</title>
+        <title>{HOME_PAGE_TITLE}</title>
         <meta name="description" content={HOME_META_DESCRIPTION} />
         <link rel="canonical" href="https://lonemountainvistas.com/" />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://lonemountainvistas.com/" />
-        <meta property="og:title" content="Lone Mountain Vistas | Luxury Real Estate in Northwest Las Vegas" />
+        <meta property="og:title" content={HOME_PAGE_TITLE} />
         <meta property="og:description" content={HOME_META_DESCRIPTION} />
         <meta property="og:image" content="https://lonemountainvistas.com/images/og-image.jpg" />
         <meta property="og:image:secure_url" content="https://lonemountainvistas.com/images/og-image.jpg" />
@@ -70,13 +44,13 @@ export default function Home() {
         <meta name="twitter:site" content="@LoneMountainVistas" />
         <meta name="twitter:creator" content="@LoneMountainVistas" />
         <meta name="twitter:url" content="https://lonemountainvistas.com/" />
-        <meta name="twitter:title" content="Lone Mountain Vistas | Luxury Real Estate in Northwest Las Vegas" />
+        <meta name="twitter:title" content={HOME_PAGE_TITLE} />
         <meta name="twitter:description" content={HOME_META_DESCRIPTION} />
         <meta name="twitter:image" content="https://lonemountainvistas.com/images/og-image.jpg" />
         <meta name="twitter:image:alt" content="Lone Mountain Vistas - Luxury Real Estate in Northwest Las Vegas" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqSchema).replace(/</g, '\\u003c') }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(homeFaqSchema) }}
         />
       </Head>
       <main>
@@ -128,11 +102,11 @@ export default function Home() {
                 <p className="agent-card-role">Head of Lone Mountain Heights Team</p>
                 <div className="agent-card-divider"></div>
                 <div className="agent-card-contact">
-                  <a href="tel:702-222-1964" className="agent-phone">
+                  <a href={`tel:${HOME_PHONE}`} className="agent-phone">
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                     </svg>
-                    702-222-1964
+                    {HOME_PHONE}
                   </a>
                   <a href="mailto:DrDuffySells@LoneMountainVistas.com" className="agent-email">
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "postbuild": "node scripts/inject-meta-tags.js",
-    "start": "next start -p $PORT"
+    "start": "next start -p $PORT",
+    "verify:home-seo": "node scripts/verify-home-seo.js"
   },
   "dependencies": {
     "next": "15.5.28",

@@ -2,6 +2,8 @@ import Head from 'next/head';
 import Script from 'next/script';
 import '../styles/globals.css';
 import Navbar from '../components/Navbar';
+import { HOME_PHONE } from '../lib/homeSeo';
+import { serializeJsonLd } from '../lib/serializeJsonLd';
 
 // RealScout Agent ID - Update this with your actual RealScout agent encoded ID
 const REALSCOUT_AGENT_ID = "QWdlbnQtMjI1MDUw";
@@ -14,6 +16,7 @@ const siteSchema = {
       '@id': 'https://lonemountainvistas.com/#agent',
       name: 'Dr. Jan Duffy, REALTOR®',
       url: 'https://lonemountainvistas.com',
+      telephone: HOME_PHONE,
       areaServed: { '@type': 'Place', name: 'Lone Mountain, Las Vegas, NV' },
       memberOf: { '@type': 'Organization', name: 'Berkshire Hathaway HomeServices Nevada Properties' },
       identifier: { '@type': 'PropertyValue', name: 'Nevada real estate license', value: 'S.0197614.LLC' },
@@ -38,7 +41,7 @@ function MyApp({ Component, pageProps }) {
         <link rel="dns-prefetch" href="https://em.realscout.com" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(siteSchema) }}
         />
       </Head>
 
