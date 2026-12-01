@@ -137,7 +137,7 @@ export default function Services() {
           <BookingCta
             audience="buyer"
             heading="Ready to get started?"
-            body="Book a buyer consultation with Dr. Jan Duffy, or call 702-222-1964. Sellers can schedule a listing consultation from the Seller&apos;s Guide."
+            body="Book a buyer consultation with Dr. Jan Duffy, or call 702-222-1964. Sellers can schedule a listing consultation from the Seller's Guide."
             placement="services-page-cta"
           />
 
