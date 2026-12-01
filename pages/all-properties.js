@@ -5,6 +5,7 @@ import propertiesData from '../assets/data/properties.json';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function AllProperties({ properties }) {
   return (
@@ -28,6 +29,13 @@ export default function AllProperties({ properties }) {
             <RealScoutSimpleSearch className="all-properties-simple-search-widget" />
           </div>
         </div>
+
+        <BookingCta
+          audience="showing"
+          heading="Found a home you want to tour?"
+          body="Schedule a showing with Dr. Jan Duffy, or call 702-222-1964. Prefer a full search plan first? Book a buyer consultation from the Buyer's Guide."
+          placement="all-properties-showing"
+        />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {properties.map((property) => (

@@ -1,10 +1,43 @@
-import { calendlyUrl, CALENDLY_BUYER, CALENDLY_LISTING } from '../lib/calendly';
+import {
+  calendlyUrl,
+  CALENDLY_BUYER,
+  CALENDLY_LISTING,
+  CALENDLY_SHOWING,
+} from '../lib/calendly';
 
 const PHONE = '702-222-1964';
 
+function resolveAudience(audience) {
+  switch (audience) {
+    case 'seller':
+      return {
+        event: CALENDLY_LISTING,
+        bookLabel: 'Book a Listing Consultation',
+      };
+    case 'showing':
+      return {
+        event: CALENDLY_SHOWING,
+        bookLabel: 'Schedule a Showing',
+      };
+    case 'buyer':
+      return {
+        event: CALENDLY_BUYER,
+        bookLabel: 'Book a Buyer Consultation',
+      };
+    default: {
+      const _exhaustive = audience;
+      void _exhaustive;
+      return {
+        event: CALENDLY_BUYER,
+        bookLabel: 'Book a Buyer Consultation',
+      };
+    }
+  }
+}
+
 /**
- * Engagement CTA for buyer or seller paths — call + book on Calendly.
- * Plain links only (no embed); matches existing callout styling.
+ * Engagement CTA — call + book on Calendly.
+ * Plain links only (no embed).
  */
 export default function BookingCta({
   audience = 'buyer',
@@ -12,9 +45,7 @@ export default function BookingCta({
   body,
   placement,
 }) {
-  const isSeller = audience === 'seller';
-  const event = isSeller ? CALENDLY_LISTING : CALENDLY_BUYER;
-  const bookLabel = isSeller ? 'Book a Listing Consultation' : 'Book a Buyer Consultation';
+  const { event, bookLabel } = resolveAudience(audience);
   const href = calendlyUrl(event, placement);
 
   return (

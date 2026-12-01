@@ -3,6 +3,7 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function About() {
   return (
@@ -82,7 +83,12 @@ export default function About() {
             <li>Post-sale support and referrals</li>
           </ul>
 
-          
+          <BookingCta
+            audience="buyer"
+            heading="Work with Dr. Jan Duffy on your next move"
+            body="Book a buyer consultation to plan your Lone Mountain search, or call 702-222-1964. Sellers can schedule a listing consultation from the Seller's Guide."
+            placement="about-page-cta"
+          />
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Search Homes in Lone Mountain</h3>

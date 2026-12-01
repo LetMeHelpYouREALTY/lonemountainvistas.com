@@ -4,6 +4,9 @@ import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
 import BookingCta from '../components/BookingCta';
+import PageFaq from '../components/PageFaq';
+import { SELLER_FAQS, sellerFaqSchema } from '../lib/pageFaqs';
+import { serializeJsonLd } from '../lib/serializeJsonLd';
 
 export default function Sellers() {
   return (
@@ -15,6 +18,10 @@ export default function Sellers() {
         <meta property="og:description" content="Expert guidance for home sellers in northwest Las Vegas." />
         <meta property="og:url" content="https://lonemountainvistas.com/sellers" />
         <link rel="canonical" href="https://lonemountainvistas.com/sellers" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(sellerFaqSchema) }}
+        />
       </Head>
 
       <main className="container mx-auto px-4 py-8 max-w-4xl">
@@ -174,6 +181,8 @@ export default function Sellers() {
           <p className="text-gray-700 mb-6 leading-relaxed">
             After accepting an offer, the buyer will conduct inspections and secure financing. Your agent will coordinate with all parties, handle any issues that arise, and guide you through to closing day when you&apos;ll sign the final documents and transfer ownership.
           </p>
+
+          <PageFaq faqs={SELLER_FAQS} />
 
           <BookingCta
             audience="seller"

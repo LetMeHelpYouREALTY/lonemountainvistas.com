@@ -4,6 +4,9 @@ import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
 import BookingCta from '../components/BookingCta';
+import PageFaq from '../components/PageFaq';
+import { BUYER_FAQS, buyerFaqSchema } from '../lib/pageFaqs';
+import { serializeJsonLd } from '../lib/serializeJsonLd';
 
 export default function Buyers() {
   return (
@@ -15,6 +18,10 @@ export default function Buyers() {
         <meta property="og:description" content="Expert guidance for home buyers in northwest Las Vegas." />
         <meta property="og:url" content="https://lonemountainvistas.com/buyers" />
         <link rel="canonical" href="https://lonemountainvistas.com/buyers" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(buyerFaqSchema) }}
+        />
       </Head>
 
       <main className="container mx-auto px-4 py-8 max-w-4xl">
@@ -147,6 +154,8 @@ export default function Buyers() {
           <p className="text-gray-700 mb-6 leading-relaxed">
             The closing process involves finalizing your mortgage, completing a final walk-through, signing all documents, and transferring ownership. Your agent and lender will guide you through every step to ensure a smooth closing day.
           </p>
+
+          <PageFaq faqs={BUYER_FAQS} />
 
           <BookingCta
             audience="buyer"
