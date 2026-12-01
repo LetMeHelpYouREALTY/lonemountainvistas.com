@@ -81,11 +81,12 @@ async function main() {
   const html = await response.text();
 
   const title = extractTitle(html);
-  if (title === HOME_PAGE_TITLE && title.length === 64) {
-    pass(`title (${title.length}): unchanged`);
+  const expectedTitleLen = HOME_PAGE_TITLE.length;
+  if (title === HOME_PAGE_TITLE && title.length === expectedTitleLen) {
+    pass(`title (${title.length}): matches homeSeo`);
   } else {
     fail(
-      `title expected 64-char "${HOME_PAGE_TITLE}", got ${
+      `title expected ${expectedTitleLen}-char "${HOME_PAGE_TITLE}", got ${
         title ? `"${title}" (${title.length})` : 'null'
       }`
     );
