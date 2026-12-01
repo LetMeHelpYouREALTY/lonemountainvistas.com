@@ -4,7 +4,19 @@ import { Analytics as VercelAnalytics } from '@vercel/analytics/next';
 import { SpeedInsights as VercelSpeedInsights } from '@vercel/speed-insights/next';
 import '../styles/globals.css';
 import Navbar from '../components/Navbar';
-import { HOME_PHONE } from '../lib/homeSeo';
+import {
+  AGENT_NAME,
+  BROKERAGE_NAME,
+  BUSINESS_NAME,
+  CLIENT_PHONE,
+  LICENSE_ID,
+  MAPS_DIRECTIONS_URL,
+  MAPS_SEARCH_URL,
+  OFFICE_ADDRESS_LINE,
+  OPENING_HOURS_SPEC,
+  OPENING_HOURS_VISIBLE,
+  postalAddress,
+} from '../lib/businessNap';
 import { serializeJsonLd } from '../lib/serializeJsonLd';
 
 // RealScout Agent ID - Update this with your actual RealScout agent encoded ID
@@ -16,17 +28,19 @@ const siteSchema = {
     {
       '@type': 'RealEstateAgent',
       '@id': 'https://lonemountainvistas.com/#agent',
-      name: 'Dr. Jan Duffy, REALTOR®',
+      name: AGENT_NAME,
       url: 'https://lonemountainvistas.com',
-      telephone: HOME_PHONE,
+      telephone: CLIENT_PHONE,
+      address: postalAddress,
+      openingHoursSpecification: OPENING_HOURS_SPEC,
       areaServed: { '@type': 'Place', name: 'Lone Mountain, Las Vegas, NV' },
-      memberOf: { '@type': 'Organization', name: 'Berkshire Hathaway HomeServices Nevada Properties' },
-      identifier: { '@type': 'PropertyValue', name: 'Nevada real estate license', value: 'S.0197614.LLC' },
+      memberOf: { '@type': 'Organization', name: BROKERAGE_NAME },
+      identifier: { '@type': 'PropertyValue', name: 'Nevada real estate license', value: LICENSE_ID },
     },
     {
       '@type': 'WebSite',
       '@id': 'https://lonemountainvistas.com/#website',
-      name: 'Lone Mountain Vistas',
+      name: BUSINESS_NAME,
       url: 'https://lonemountainvistas.com',
       publisher: { '@id': 'https://lonemountainvistas.com/#agent' },
     },
@@ -84,8 +98,41 @@ function MyApp({ Component, pageProps }) {
         <Component {...pageProps} />
       </div>
       <footer className="bg-[#0A2540] text-gray-300 text-sm text-center py-6 px-4">
-        <p>&copy; {new Date().getFullYear()} Lone Mountain Vistas · Dr. Jan Duffy, REALTOR®</p>
-        <p className="mt-1">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
+        <p>&copy; {new Date().getFullYear()} {BUSINESS_NAME} · {AGENT_NAME}</p>
+        <p className="mt-1">
+          {BROKERAGE_NAME} since September 2008 · License {LICENSE_ID}
+        </p>
+        <p className="mt-2">
+          <a href={`tel:${CLIENT_PHONE}`} className="underline hover:text-white">
+            {CLIENT_PHONE}
+          </a>
+          {' · '}
+          {OFFICE_ADDRESS_LINE}
+        </p>
+        <p className="mt-1">
+          {OPENING_HOURS_VISIBLE.map(({ days, hours }) => `${days}: ${hours}`).join(' · ')}
+        </p>
+        <p className="mt-2 space-x-3">
+          <a href={`tel:${CLIENT_PHONE}`} className="underline hover:text-white">
+            Call
+          </a>
+          <a
+            href={MAPS_DIRECTIONS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-white"
+          >
+            Directions
+          </a>
+          <a
+            href={MAPS_SEARCH_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-white"
+          >
+            View Google Reviews
+          </a>
+        </p>
       </footer>
       <VercelAnalytics />
       <VercelSpeedInsights />

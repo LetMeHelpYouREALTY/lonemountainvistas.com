@@ -1,24 +1,41 @@
 import Head from 'next/head';
 import Link from 'next/link';
-import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
-import { calendlyUrl, CALENDLY_BUYER, CALENDLY_LISTING } from '../lib/calendly';
+import {
+  AGENT_NAME,
+  BROKERAGE_NAME,
+  CLIENT_PHONE,
+  GOOGLE_REVIEWS_URL,
+  LICENSE_ID,
+  MAPS_DIRECTIONS_URL,
+  MAPS_EMBED_URL,
+  OFFICE_ADDRESS_LINE,
+  OPENING_HOURS_VISIBLE,
+} from '../lib/businessNap';
 
 export default function Contact() {
   return (
     <>
       <Head>
         <title>Contact Dr. Jan Duffy | Lone Mountain Vistas Real Estate</title>
-        <meta name="description" content="Contact Dr. Jan Duffy for expert real estate services in Lone Mountain, Las Vegas. Phone: 702-222-1964 | Email: DrDuffySells@LoneMountainVistas.com" />
+        <meta
+          name="description"
+          content={`Contact Dr. Jan Duffy for real estate services in Lone Mountain, Las Vegas. Phone: ${CLIENT_PHONE} | Email: DrDuffySells@LoneMountainVistas.com | Office: ${OFFICE_ADDRESS_LINE}`}
+        />
         <meta property="og:title" content="Contact Dr. Jan Duffy | Lone Mountain Vistas" />
-        <meta property="og:description" content="Get in touch with Dr. Jan Duffy for all your real estate needs in northwest Las Vegas." />
+        <meta
+          property="og:description"
+          content="Get in touch with Dr. Jan Duffy for all your real estate needs in northwest Las Vegas."
+        />
         <meta property="og:url" content="https://lonemountainvistas.com/contact" />
         <link rel="canonical" href="https://lonemountainvistas.com/contact" />
       </Head>
 
       <main className="container mx-auto px-4 py-8 max-w-4xl">
         <nav className="mb-8 text-sm">
-          <Link href="/" className="text-[#1E6BB8] hover:underline">Home</Link>
+          <Link href="/" className="text-[#1E6BB8] hover:underline">
+            Home
+          </Link>
           <span className="mx-2 text-gray-400">/</span>
           <span className="text-gray-600">Contact</span>
         </nav>
@@ -29,77 +46,97 @@ export default function Contact() {
           </h1>
 
           <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-            Ready to buy or sell in the Lone Mountain area? I&apos;m here to help you navigate the real estate market with expertise, integrity, and personalized service. Get in touch today to discuss your real estate goals.
+            Ready to buy or sell in the Lone Mountain area? I&apos;m here to help you navigate the
+            real estate market with expertise, integrity, and personalized service. Get in touch
+            today to discuss your real estate goals.
           </p>
+
+          <div className="flex flex-wrap gap-3 mb-10">
+            <a
+              href={`tel:${CLIENT_PHONE}`}
+              className="inline-flex items-center px-5 py-2.5 bg-[#1E6BB8] hover:bg-[#155A94] text-white text-sm font-semibold rounded-lg transition-colors"
+            >
+              Call {CLIENT_PHONE}
+            </a>
+            <a
+              href={MAPS_DIRECTIONS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center px-5 py-2.5 border border-[#1E6BB8] text-[#1E6BB8] hover:bg-blue-50 text-sm font-semibold rounded-lg transition-colors"
+            >
+              Directions
+            </a>
+            <a
+              href={GOOGLE_REVIEWS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center px-5 py-2.5 border border-[#1E6BB8] text-[#1E6BB8] hover:bg-blue-50 text-sm font-semibold rounded-lg transition-colors"
+            >
+              View Google Reviews
+            </a>
+          </div>
 
           <div className="grid md:grid-cols-2 gap-8 my-12">
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h2 className="text-2xl font-bold text-[#0A2540] mb-4">Phone</h2>
-              <p className="text-gray-700 mb-4">
-                Call or text me directly:
-              </p>
+              <p className="text-gray-700 mb-4">Call or text me directly:</p>
               <p className="text-2xl font-semibold text-[#1E6BB8]">
-                <a href="tel:702-222-1964" className="hover:underline">702-222-1964</a>
+                <a href={`tel:${CLIENT_PHONE}`} className="hover:underline">
+                  {CLIENT_PHONE}
+                </a>
               </p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h2 className="text-2xl font-bold text-[#0A2540] mb-4">Email</h2>
-              <p className="text-gray-700 mb-4">
-                Send me an email:
-              </p>
+              <p className="text-gray-700 mb-4">Send me an email:</p>
               <p className="text-lg">
-                <a href="mailto:DrDuffySells@LoneMountainVistas.com" className="text-[#1E6BB8] hover:underline break-all">
+                <a
+                  href="mailto:DrDuffySells@LoneMountainVistas.com"
+                  className="text-[#1E6BB8] hover:underline break-all"
+                >
                   DrDuffySells@LoneMountainVistas.com
                 </a>
               </p>
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6 my-8">
-            <a
-              href={calendlyUrl(CALENDLY_BUYER, 'contact-page-buyer')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block bg-white p-6 rounded-lg shadow-md border border-[#e3e8ef] hover:border-[#3A8DDE] transition-colors"
-            >
-              <h2 className="text-xl font-bold text-[#0A2540] mb-2">Buyers</h2>
-              <p className="text-gray-700 mb-3">
-                Book a 30-minute buyer consultation to plan your Lone Mountain search.
-              </p>
-              <span className="text-[#1E6BB8] font-semibold">
-                Schedule on Calendly
-                <span className="sr-only"> (opens Calendly in a new tab)</span>
-              </span>
-            </a>
-            <a
-              href={calendlyUrl(CALENDLY_LISTING, 'contact-page-seller')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block bg-white p-6 rounded-lg shadow-md border border-[#e3e8ef] hover:border-[#3A8DDE] transition-colors"
-            >
-              <h2 className="text-xl font-bold text-[#0A2540] mb-2">Sellers</h2>
-              <p className="text-gray-700 mb-3">
-                Book a listing consultation for pricing strategy and market timing.
-              </p>
-              <span className="text-[#1E6BB8] font-semibold">
-                Schedule on Calendly
-                <span className="sr-only"> (opens Calendly in a new tab)</span>
-              </span>
-            </a>
-          </div>
-
           <div className="bg-blue-50 border-l-4 border-[#1E6BB8] p-6 my-8 rounded">
             <h2 className="text-2xl font-bold text-[#0A2540] mb-4">Office Information</h2>
             <div className="space-y-2 text-gray-700">
-              <p><strong>Dr. Jan Duffy</strong></p>
-              <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
+              <p>
+                <strong>{AGENT_NAME}</strong>
+              </p>
+              <p>Head of Lone Mountain Heights Team</p>
+              <p>{BROKERAGE_NAME}</p>
+              <p>License {LICENSE_ID}</p>
+              <p>{OFFICE_ADDRESS_LINE}</p>
+              <ul className="mt-4 space-y-1">
+                {OPENING_HOURS_VISIBLE.map(({ days, hours }) => (
+                  <li key={days}>
+                    <strong>{days}:</strong> {hours}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 
-          <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
-            Services I Offer
-          </h2>
+          <div className="my-10">
+            <h2 className="text-2xl font-bold text-[#0A2540] mb-4">Find the Office</h2>
+            <div className="overflow-hidden rounded-lg border border-gray-200">
+              <iframe
+                title={`Map to ${OFFICE_ADDRESS_LINE}`}
+                src={MAPS_EMBED_URL}
+                width="100%"
+                height="360"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="w-full border-0"
+              />
+            </div>
+          </div>
+
+          <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">Services I Offer</h2>
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
             <div className="bg-white p-6 rounded-lg shadow-md">

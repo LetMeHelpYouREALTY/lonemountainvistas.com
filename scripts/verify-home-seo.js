@@ -10,6 +10,7 @@ const {
   HOME_PAGE_TITLE,
   HOME_PHONE,
 } = require('../lib/homeSeo');
+const { OFFICE_STREET, OFFICE_POSTAL, postalAddress } = require('../lib/businessNap');
 
 const DEFAULT_URL = 'https://lonemountainvistas.com/';
 const USER_AGENT = 'Googlebot';
@@ -59,6 +60,21 @@ function findFaqPage(blocks) {
   return null;
 }
 
+function findAgentGraph(blocks) {
+  for (const block of blocks) {
+    try {
+      const data = JSON.parse(block);
+      const graph = data?.['@graph'];
+      if (!Array.isArray(graph)) continue;
+      const agent = graph.find((node) => node?.['@type'] === 'RealEstateAgent');
+      if (agent) return { data, agent, raw: block };
+    } catch {
+      // try next block
+    }
+  }
+  return null;
+}
+
 async function main() {
   const urlArgIndex = process.argv.indexOf('--');
   const url =
@@ -93,11 +109,12 @@ async function main() {
   }
 
   const metaDesc = extractMetaDescription(html);
-  if (metaDesc === HOME_META_DESCRIPTION && metaDesc.length === 137) {
-    pass(`meta description (${metaDesc.length}): unchanged`);
+  const expectedMetaLen = HOME_META_DESCRIPTION.length;
+  if (metaDesc === HOME_META_DESCRIPTION && metaDesc.length === expectedMetaLen) {
+    pass(`meta description (${metaDesc.length}): matches homeSeo`);
   } else {
     fail(
-      `meta expected 137-char value, got ${
+      `meta expected ${expectedMetaLen}-char value, got ${
         metaDesc ? `"${metaDesc}" (${metaDesc.length})` : 'null'
       }`
     );
@@ -117,6 +134,44 @@ async function main() {
   }
 
   const blocks = extractLdJsonBlocks(html);
+
+  const agentGraph = findAgentGraph(blocks);
+  if (!agentGraph) {
+    fail('RealEstateAgent JSON-LD graph not found or failed to parse');
+  } else if (/</.test(agentGraph.raw)) {
+    fail('site JSON-LD still contains raw "<" (escape missing)');
+  } else {
+    pass('site JSON-LD parses with no raw "<"');
+    const { agent } = agentGraph;
+    if (agent.telephone === HOME_PHONE) {
+      pass(`schema telephone matches CTA (${HOME_PHONE})`);
+    } else {
+      fail(`schema telephone expected ${HOME_PHONE}, got ${agent.telephone}`);
+    }
+    if (
+      agent.address?.streetAddress === postalAddress.streetAddress &&
+      agent.address?.postalCode === postalAddress.postalCode
+    ) {
+      pass(`schema address matches GBP office (${OFFICE_STREET}, ${OFFICE_POSTAL})`);
+    } else {
+      fail('schema address missing or does not match GBP office');
+    }
+    if (
+      Array.isArray(agent.openingHoursSpecification) &&
+      agent.openingHoursSpecification.length >= 2
+    ) {
+      pass('schema openingHoursSpecification present');
+    } else {
+      fail('schema openingHoursSpecification missing');
+    }
+  }
+
+  if (!html.includes(OFFICE_STREET)) {
+    fail(`visible office street missing (${OFFICE_STREET})`);
+  } else {
+    pass('visible office address present in HTML');
+  }
+
   const faq = findFaqPage(blocks);
   if (!faq) {
     fail('FAQPage JSON-LD not found or failed to parse');
