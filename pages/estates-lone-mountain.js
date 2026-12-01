@@ -3,16 +3,17 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function EstatesLoneMountain() {
   return (
     <>
       <Head>
-        <title>The Estates at Lone Mountain: Luxury Custom Homes Near Regional Park in Northwest Las Vegas</title>
-        <meta name="description" content="Discover The Estates at Lone Mountain, a premier luxury community featuring custom homes and modern amenities near Lone Mountain Regional Park in northwest Las Vegas. Experience upscale living with convenient access to hiking trails, equestrian facilities, and Summerlin." />
-        <meta name="keywords" content="Estates at Lone Mountain, luxury homes Las Vegas, custom homes northwest Las Vegas, Lone Mountain real estate, luxury community Las Vegas, Summerlin area homes" />
-        <meta property="og:title" content="The Estates at Lone Mountain: Luxury Custom Homes" />
-        <meta property="og:description" content="Premium luxury community near Lone Mountain Regional Park featuring custom homes, modern amenities, and convenient access to hiking trails and Summerlin." />
+        <title>The Estates at Lone Mountain | Custom Homes Near Lone Mountain Park</title>
+        <meta name="description" content="Custom homes in The Estates at Lone Mountain near Lone Mountain Park in northwest Las Vegas. Mountain views, 215 Beltway access, and trails close by. Call Dr. Jan Duffy at 702-222-1964." />
+        <meta name="keywords" content="Estates at Lone Mountain, custom homes northwest Las Vegas, Lone Mountain real estate, mountain view homes Las Vegas, Summerlin area homes" />
+        <meta property="og:title" content="The Estates at Lone Mountain | Custom Homes Near the Park" />
+        <meta property="og:description" content="Custom homes near Lone Mountain Park with mountain views and quick access to the 215 Beltway and Summerlin." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://lonemountainvistas.com/estates-lone-mountain" />
         <link rel="canonical" href="https://lonemountainvistas.com/estates-lone-mountain" />
@@ -27,12 +28,19 @@ export default function EstatesLoneMountain() {
 
         <article>
           <h1 className="text-4xl md:text-5xl font-bold text-[#0A2540] mb-6">
-            The Estates at Lone Mountain: Premier Luxury Living Near Las Vegas Regional Park
+            The Estates at Lone Mountain: Custom Homes Near Lone Mountain Park
           </h1>
 
           <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-            The Estates at Lone Mountain represents one of northwest Las Vegas&apos;s notable residential communities, offering discerning homebuyers an exceptional opportunity to own custom luxury homes in close proximity to Lone Mountain Regional Park. This carefully planned community combines sophisticated residential architecture with modern amenities and unparalleled access to outdoor recreation, creating a lifestyle that seamlessly integrates natural beauty with contemporary convenience.
+            The Estates at Lone Mountain is a northwest Las Vegas community of custom homes near Lone Mountain Park. Buyers come for mountain views, larger lots, and short access to trails, equestrian facilities, and the 215 Beltway toward Summerlin.
           </p>
+
+          <BookingCta
+            audience="buyer"
+            heading="Tour custom homes in The Estates"
+            body="Book a buyer consultation with Dr. Jan Duffy to review available inventory, lot options, and a showing plan — or call 702-222-1964."
+            placement="estates-page-cta"
+          />
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
             Exceptional Location and Natural Setting
@@ -91,11 +99,11 @@ export default function EstatesLoneMountain() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Custom home construction at The Estates at Lone Mountain typically involves builders and contractors who specialize in luxury residential development, ensuring that construction quality and material selection meet high standards. Homeowners can work directly with builders to specify premium materials, energy-efficient systems, and finishes that align with their preferences and budget considerations.
+            Custom home construction at The Estates at Lone Mountain typically involves builders who focus on higher-spec residential work, so material selection and finish quality stay front and center. Homeowners can work directly with builders to specify premium materials, energy-efficient systems, and finishes that match their preferences and budget.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            This hands-on approach to home construction allows for attention to detail that may be difficult to achieve in production-built homes. From custom millwork and cabinetry to premium flooring materials, high-end appliances, and sophisticated home automation systems, custom construction provides opportunities to create homes that truly reflect luxury living standards while incorporating the latest in residential technology and design trends.
+            This hands-on approach allows detail that production homes often skip — custom millwork and cabinetry, premium flooring, higher-end appliances, and home automation — so finishes and systems match how you actually live in the house.
           </p>
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
@@ -103,7 +111,7 @@ export default function EstatesLoneMountain() {
           </h2>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Beyond the natural advantages of its location, The Estates at Lone Mountain offers residents access to thoughtfully planned amenities that enhance daily living and support an active, social lifestyle. These features reflect contemporary expectations for luxury residential communities while respecting the natural character of the surrounding environment.
+            Beyond the park setting, The Estates at Lone Mountain offers planned amenities that support daily routines while keeping the mountain and desert landscape in view.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
@@ -167,7 +175,7 @@ export default function EstatesLoneMountain() {
           </h2>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Real estate investment in The Estates at Lone Mountain offers several factors that support property value appreciation over time. The combination of limited supply in a desirable location, proximity to natural amenities, access to urban services, and the intrinsic value of custom-built luxury homes creates a compelling investment profile.
+            Property values in The Estates at Lone Mountain are shaped by limited custom-home inventory, park proximity, 215 Beltway access, and the cost of replacing custom construction — factors buyers and sellers should weigh with current comps.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
@@ -207,7 +215,7 @@ export default function EstatesLoneMountain() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Unlike many suburban developments that feel disconnected from natural surroundings, The Estates at Lone Mountain benefits from its direct relationship with the mountain and park. This connection creates a sense of place and environmental awareness that many luxury homebuyers value. The natural setting provides visual interest, privacy buffers, and a tranquil atmosphere that enhances daily living.
+            Unlike many suburban developments that feel disconnected from natural surroundings, The Estates at Lone Mountain benefits from its direct relationship with the mountain and park. The natural setting provides visual interest, privacy buffers, and a quieter atmosphere for daily living.
           </p>
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
@@ -234,11 +242,12 @@ export default function EstatesLoneMountain() {
             Like many planned communities, The Estates at Lone Mountain likely operates under homeowners association (HOA) guidelines that help maintain community standards and preserve property values. Prospective buyers should review HOA documents, understand fee structures, and ensure that community guidelines align with their lifestyle preferences and expectations for property use.
           </p>
 
-          <div className="bg-blue-50 border-l-4 border-[#3A8DDE] p-6 my-8">
-            <p className="text-gray-800 leading-relaxed">
-              <strong>Exploring The Estates at Lone Mountain:</strong> If you&apos;re considering luxury homeownership in northwest Las Vegas, The Estates at Lone Mountain offers a unique combination of custom construction, natural setting, and convenient access to recreational and urban amenities. Contact our team to learn more about available properties and building opportunities in this exceptional community.
-            </p>
-          </div>
+          <BookingCta
+            audience="showing"
+            heading="Ready to see homes in The Estates?"
+            body="Schedule a showing with Dr. Jan Duffy, or call 702-222-1964 to discuss timing and current inventory."
+            placement="estates-page-showing"
+          />
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Search Homes in The Estates at Lone Mountain</h3>
@@ -260,7 +269,7 @@ export default function EstatesLoneMountain() {
               </li>
               <li>
                 <Link href="/all-properties" className="text-[#3A8DDE] hover:underline">
-                  Browse available luxury properties in the Lone Mountain area
+                  Browse available properties in the Lone Mountain area
                 </Link>
               </li>
             </ul>

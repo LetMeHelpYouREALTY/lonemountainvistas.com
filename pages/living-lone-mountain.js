@@ -3,6 +3,7 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function LivingLoneMountain() {
   return (
@@ -246,11 +247,12 @@ export default function LivingLoneMountain() {
             Real estate investment in Lone Mountain offers several factors that support long-term value, including limited supply in desirable locations, proximity to natural and recreational amenities, access to transportation and urban services, and the area&apos;s reputation as a desirable residential destination. These factors contribute to investment appeal for both primary residence buyers and those considering real estate as an investment asset.
           </p>
 
-          <div className="bg-blue-50 border-l-4 border-[#3A8DDE] p-6 my-8">
-            <p className="text-gray-800 leading-relaxed">
-              <strong>Discover Lone Mountain Living:</strong> If you&apos;re considering making Lone Mountain your home, our team can provide detailed information about available properties, community amenities, and what makes this area one of northwest Las Vegas&apos;s most desirable residential destinations. Contact us to explore homeownership opportunities in Lone Mountain.
-            </p>
-          </div>
+          <BookingCta
+            audience="buyer"
+            heading="Start your Lone Mountain home search"
+            body="Book a buyer consultation with Dr. Jan Duffy to map neighborhoods, inventory, and next steps — or call 702-222-1964."
+            placement="living-page-cta"
+          />
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Search Homes in Lone Mountain</h3>
@@ -267,7 +269,7 @@ export default function LivingLoneMountain() {
               </li>
               <li>
                 <Link href="/estates-lone-mountain" className="text-[#3A8DDE] hover:underline">
-                  Learn about The Estates at Lone Mountain luxury community
+                  Learn about The Estates at Lone Mountain custom homes
                 </Link>
               </li>
               <li>

@@ -92,7 +92,7 @@ export default function About() {
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Search Homes in Lone Mountain</h3>
-            <p className="text-gray-600 mb-4">Search by neighborhood, city, or school</p>
+            <p className="text-gray-600 mb-4">Search by neighborhood, city, or ZIP</p>
             <div className="bg-blue-50 p-6 rounded-lg mb-8 flex justify-center">
               <RealScoutSimpleSearch className="about-simple-search-widget" />
             </div>

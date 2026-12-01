@@ -3,6 +3,7 @@ import Link from 'next/link';
 import RealScoutAdvancedSearch from '../components/RealScoutAdvancedSearch';
 import RealScoutSimpleSearch from '../components/RealScoutSimpleSearch';
 import RealScoutOfficeListings from '../components/RealScoutOfficeListings';
+import BookingCta from '../components/BookingCta';
 
 export default function MarketReports() {
   return (
@@ -171,6 +172,19 @@ export default function MarketReports() {
               </Link>
             </div>
           </div>
+
+          <BookingCta
+            audience="buyer"
+            heading="Want a custom Lone Mountain market brief?"
+            body="Book a buyer consultation for current comps and inventory in your price band, or call 702-222-1964."
+            placement="market-reports-buyer-cta"
+          />
+          <BookingCta
+            audience="seller"
+            heading="Selling in Lone Mountain?"
+            body="Book a listing consultation for pricing strategy and timing, or call 702-222-1964 for a market analysis."
+            placement="market-reports-seller-cta"
+          />
 
           <div className="mt-12 pt-8 border-t border-gray-200">
             <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Explore Current Listings</h3>
