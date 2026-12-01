@@ -11,9 +11,9 @@ export default function AllProperties({ properties }) {
     <>
       <Head>
         <title>All Properties | Lone Mountain Vistas</title>
-        <meta name="description" content="Browse our exclusive collection of luxury properties in the Lone Mountain area of Las Vegas, Nevada." />
+        <meta name="description" content="Browse current listings of properties in the Lone Mountain area of Las Vegas, Nevada." />
         <meta property="og:title" content="All Properties | Lone Mountain Vistas" />
-        <meta property="og:description" content="Browse our exclusive collection of luxury properties in the Lone Mountain area of Las Vegas, Nevada." />
+        <meta property="og:description" content="Browse current listings of properties in the Lone Mountain area of Las Vegas, Nevada." />
         <link rel="canonical" href="https://lonemountainvistas.com/all-properties" />
         <meta property="og:url" content="https://lonemountainvistas.com/all-properties" />
       </Head>

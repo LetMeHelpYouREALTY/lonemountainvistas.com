@@ -102,7 +102,7 @@ export default function MarketReports() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-2xl font-semibold text-[#0A2540] mb-4">Lone Mountain Vista V</h3>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                This walkable neighborhood offers a mix of single-family homes and has gained popularity for its community atmosphere and convenient location. The area appeals to families and professionals seeking a balance of affordability and quality of life.
+                This walkable neighborhood offers a mix of single-family homes and has gained popularity for its community atmosphere and convenient location. The area appeals to buyers seeking a balance of price point and daily convenience.
               </p>
               <Link href="/lone-mountain-vista-v" className="text-[#1E6BB8] hover:underline font-semibold">
                 Learn more about Lone Mountain Vista V →

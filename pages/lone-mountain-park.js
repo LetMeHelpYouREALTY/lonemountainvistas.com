@@ -9,8 +9,8 @@ export default function LoneMountainPark() {
     <>
       <Head>
         <title>Lone Mountain Regional Park: Hiking Trails, Summit Views & Desert Vistas in Northwest Las Vegas</title>
-        <meta name="description" content="Discover Lone Mountain Regional Park in northwest Las Vegas. Experience breathtaking desert vistas, summit hikes, and panoramic city views on the 2.1-mile loop and challenging summit trail. Park with equestrian facilities and dog parks." />
-        <meta name="keywords" content="Lone Mountain Regional Park, Lone Mountain hiking, Las Vegas trails, desert hiking, summit views, northwest Las Vegas parks, family hiking trails" />
+        <meta name="description" content="Discover Lone Mountain Park in northwest Las Vegas at 4425 N. Jensen St. Trails, equestrian facilities, pickleball, basketball, tennis, playgrounds, and picnic areas operated by Clark County." />
+        <meta name="keywords" content="Lone Mountain Regional Park, Lone Mountain hiking, Las Vegas trails, desert hiking, summit views, northwest Las Vegas parks, hiking trails" />
         <meta property="og:title" content="Lone Mountain Regional Park: Hiking Trails & Summit Views" />
         <meta property="og:description" content="Explore Lone Mountain Regional Park's scenic trails offering desert vistas and panoramic city views from the summit. Perfect for move-up buyers, hikers, and outdoor enthusiasts." />
         <meta property="og:type" content="website" />
@@ -31,7 +31,7 @@ export default function LoneMountainPark() {
           </h1>
 
           <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-            Nestled in the northwest corner of Las Vegas, Lone Mountain Regional Park stands as one of the city&apos;s premier outdoor destinations, offering visitors spectacular desert vistas, challenging summit hikes, and panoramic views that stretch across the valley. This remarkable 2,000-acre regional park provides an accessible escape from urban life while maintaining convenient proximity to the vibrant Las Vegas Strip and surrounding communities.
+            Nestled in the northwest corner of Las Vegas, Lone Mountain Regional Park stands as one of the city&apos;s premier outdoor destinations, offering visitors spectacular desert vistas, challenging summit hikes, and panoramic views that stretch across the valley. Clark County operates the park at 4425 N. Jensen St., Las Vegas, NV 89129. Amenities include an equestrian arena, pickleball, basketball and tennis courts, playgrounds, picnic areas, and hiking trails with panoramic valley views.
           </p>
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
@@ -43,11 +43,11 @@ export default function LoneMountainPark() {
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
-            The 2.1-Mile Loop Trail: An Adventure
+            The Loop Trail Around the Mountain Base
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The primary trail at Lone Mountain Regional Park is the well-maintained 2.1-mile loop that circles the mountain&apos;s base. This relatively flat, accessible path provides an excellent introduction to the park&apos;s natural beauty without requiring extensive hiking experience or physical conditioning. Casual walkers of any experience level will find this loop well suited to an easy outing.
+            A well-maintained loop trail circles the mountain&apos;s base. This relatively flat path provides an introduction to the park&apos;s desert landscape without requiring extensive hiking experience.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
@@ -59,7 +59,7 @@ export default function LoneMountainPark() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            For those seeking a more challenging adventure, the summit trail provides a steep ascent to Lone Mountain&apos;s peak, rewarding hikers with some of the most spectacular panoramic views available in the Las Vegas area. This moderate-to-strenuous trail spans approximately 1.2 miles with an elevation gain of 534 feet, making it an ideal challenge for intermediate hikers looking to test their endurance while enjoying breathtaking scenery.
+            For those seeking a more challenging adventure, the summit trail provides a steep ascent to Lone Mountain&apos;s peak, rewarding hikers with some of the most spectacular panoramic views available in the Las Vegas area. This moderate-to-strenuous trail climbs to the peak and rewards hikers with panoramic views across the valley, Spring Mountains, and Red Rock Canyon area.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
@@ -71,7 +71,7 @@ export default function LoneMountainPark() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            A separate trailhead at Lone Mountain Regional Park offers access to a more extensive 2.7-mile loop that showcases the area&apos;s volcanic geological features and diverse desert flora. This trail system provides hikers with opportunities to observe the region&apos;s unique geological formations, including evidence of ancient volcanic activity that shaped the mountain&apos;s distinctive profile.
+            A separate trailhead offers access to an extended loop that showcases the area&apos;s volcanic geological features and desert flora, including formations shaped by ancient volcanic activity.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
@@ -115,7 +115,7 @@ export default function LoneMountainPark() {
           </h2>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Understanding trail difficulty ratings helps ensure a safe and enjoyable hiking experience at Lone Mountain Regional Park. The park&apos;s trails range from easy, accessible paths suitable for all ages to moderate, challenging routes that require adequate physical preparation and appropriate hiking equipment.
+            Trail difficulty varies. Paths range from easy routes around the base to moderate summit climbs that require physical preparation, water, and sun protection.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
@@ -123,7 +123,7 @@ export default function LoneMountainPark() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The summit trail is classified as moderate difficulty due to its combination of distance, elevation gain, and terrain challenges. The 1.2-mile ascent with 534 feet of elevation gain requires reasonable cardiovascular fitness and basic hiking experience. The trail&apos;s steep sections, rocky surfaces, and exposure to desert sun demand respect and proper preparation.
+            The summit trail is classified as moderate difficulty due to its combination of distance, elevation gain, and terrain challenges. The ascent requires reasonable cardiovascular fitness and basic hiking experience. Steep sections, rocky surfaces, and desert sun demand respect and proper preparation.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
@@ -135,11 +135,11 @@ export default function LoneMountainPark() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Safety should always be a primary consideration when hiking in desert environments. Lone Mountain Regional Park&apos;s trails, while well-maintained, traverse natural terrain that can present hazards including loose rocks, steep drop-offs, and extreme temperatures. Visitors should inform others of their hiking plans, carry a charged mobile phone, and be prepared to turn back if conditions become unsafe.
+            Safety should always be a primary consideration when hiking in desert environments. Lone Mountain Regional Park&apos;s trails, while well-maintained, traverse natural terrain that can present hazards including loose rocks, steep drop-offs, and extreme temperatures. Visitors should inform others of their hiking plans, carry a charged mobile phone, and be prepared to turn back if conditions worsen.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The park&apos;s popularity means that trails are generally well-traveled, providing a measure of safety through the presence of other hikers. However, it&apos;s important to remember that cell phone reception may be limited in some areas, and assistance may not be immediately available. Carrying a basic first aid kit, wearing appropriate clothing, and respecting your physical limits are essential practices for safe desert hiking.
+            The park&apos;s popularity means that trails are generally well-traveled, so other hikers are often nearby. However, it&apos;s important to remember that cell phone reception may be limited in some areas, and assistance may not be immediately available. Carrying a basic first aid kit, wearing appropriate clothing, and respecting your physical limits are essential practices for desert hiking.
           </p>
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
@@ -167,11 +167,11 @@ export default function LoneMountainPark() {
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
-            Picnic Areas and Family Gathering Spaces
+            Picnic Areas and Gathering Spaces
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Scattered throughout the park are numerous picnic areas equipped with tables, shade structures, and nearby restroom facilities. These spaces provide ideal locations for family gatherings, social events, or simply enjoying a meal surrounded by natural beauty. Many picnic areas are positioned to take advantage of scenic views, making them popular destinations for birthday parties, family reunions, and community events.
+            Scattered throughout the park are numerous picnic areas equipped with tables, shade structures, and nearby restroom facilities. These spaces work well for gatherings, social events, or a meal with desert views. Many picnic areas are positioned for scenic overlooks.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">
@@ -179,7 +179,7 @@ export default function LoneMountainPark() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The park&apos;s playground areas offer safe, modern equipment designed to engage children of various ages while providing parents with peace of mind through appropriate safety features and visibility. Nearby tennis courts provide opportunities for active recreation, making the park a comprehensive destination that combines natural exploration with traditional recreational activities.
+            The park&apos;s playground areas offer modern equipment with clear sight lines for supervisors. Nearby tennis courts add active recreation options alongside the trails.
           </p>
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
@@ -195,7 +195,7 @@ export default function LoneMountainPark() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The park&apos;s location near the 215 freeway ensures that visitors from Summerlin, Downtown Las Vegas, and other parts of the metropolitan area can reach Lone Mountain Regional Park within a reasonable drive time. This accessibility is particularly valuable for families and individuals who want to incorporate outdoor recreation into their regular routines without extensive travel commitments.
+            The park&apos;s location near the 215 freeway ensures that visitors from Summerlin, Downtown Las Vegas, and other parts of the metropolitan area can reach Lone Mountain Regional Park within a reasonable drive time. This accessibility helps residents incorporate outdoor recreation into regular routines without a long drive.
           </p>
 
           <h3 className="text-2xl font-semibold text-[#0A2540] mt-8 mb-4">

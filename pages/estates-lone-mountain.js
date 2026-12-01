@@ -31,7 +31,7 @@ export default function EstatesLoneMountain() {
           </h1>
 
           <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-            The Estates at Lone Mountain represents one of northwest Las Vegas&apos;s most prestigious residential communities, offering discerning homebuyers an exceptional opportunity to own custom luxury homes in close proximity to Lone Mountain Regional Park. This carefully planned community combines sophisticated residential architecture with modern amenities and unparalleled access to outdoor recreation, creating a lifestyle that seamlessly integrates natural beauty with contemporary convenience.
+            The Estates at Lone Mountain represents one of northwest Las Vegas&apos;s notable residential communities, offering discerning homebuyers an exceptional opportunity to own custom luxury homes in close proximity to Lone Mountain Regional Park. This carefully planned community combines sophisticated residential architecture with modern amenities and unparalleled access to outdoor recreation, creating a lifestyle that seamlessly integrates natural beauty with contemporary convenience.
           </p>
 
           <h2 className="text-3xl font-bold text-[#0A2540] mt-12 mb-6">
@@ -47,7 +47,7 @@ export default function EstatesLoneMountain() {
           </h3>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Residents of The Estates at Lone Mountain benefit from walking or short driving distance access to Lone Mountain Regional Park&apos;s extensive trail system, recreational facilities, and natural areas. This proximity allows homeowners to incorporate hiking, walking, and outdoor recreation into their daily routines without extensive travel, creating an active lifestyle that many modern homebuyers seek. The park&apos;s 2.1-mile loop trail, challenging summit hikes, and panoramic desert vistas become essentially an extension of the community&apos;s amenities.
+            Residents of The Estates at Lone Mountain benefit from walking or short driving distance access to Lone Mountain Regional Park&apos;s extensive trail system, recreational facilities, and natural areas. This proximity allows homeowners to incorporate hiking, walking, and outdoor recreation into their daily routines without extensive travel, creating an active lifestyle that many modern homebuyers seek. The park&apos;s trails and panoramic desert vistas sit within a short walk or drive of many homes.
           </p>
 
           <p className="text-gray-700 mb-6 leading-relaxed">
